@@ -30,5 +30,5 @@ python ship_audio_test_dataset.py --model_path="mobilenet_v3.pt2" --test_csv="te
 
 ```bash
 # Grad-CAM visualisation
-python ship_audio_gradcam.py --model_path="mobilenet_v3.pt2" --wav_path="test/task131_sample1_0.wav" --target_class=0 --mel_png="mel.png" --gradcam_png="gradcam.png" --weighted_mel_png="weighted_mel" --output_wav="weighted_output.wav"
+python ship_audio_gradcam.py --model_path="mobilenet_v3.pt2" --wav_path="test/task131_sample1_0.wav" --target_class=0 --mel_png="mel.png" --gradcam_png="gradcam.png" --weighted_mel_png="weighted_mel.png" --output_wav="weighted_output.wav"
 ```
