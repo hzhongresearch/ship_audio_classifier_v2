@@ -12,10 +12,10 @@ cd ship_audio_classifier_v2
 ```
 
 ```bash
-# Split sample data
-python ship_audio_split_dataset.py --json="sample_label.json" --audio-dir="audio" --output-dir="train" --csv="train.csv" --window=5.0 --step=5.0
-python ship_audio_split_dataset.py --json="sample_label.json" --audio-dir="audio" --output-dir="validation" --csv=validation.csv --window=5.0 --step=5.0
-python ship_audio_split_dataset.py --json="sample_label.json" --audio-dir="audio" --output-dir="test" --csv="test.csv" --window=5.0 --step=5.0
+# convert sample data
+python ship_audio_convert_dataset.py --json="sample_label.json" --audio-dir="audio" --output-dir="train" --csv="train.csv" --window=5.0 --step=5.0
+python ship_audio_convert_dataset.py --json="sample_label.json" --audio-dir="audio" --output-dir="validation" --csv=validation.csv --window=5.0 --step=5.0
+python ship_audio_convert_dataset.py --json="sample_label.json" --audio-dir="audio" --output-dir="test" --csv="test.csv" --window=5.0 --step=5.0
 ```
 
 ```bash
