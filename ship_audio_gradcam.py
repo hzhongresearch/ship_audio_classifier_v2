@@ -15,6 +15,7 @@ import torch
 import torch.nn.functional as F
 
 import ship_audio_train_mobilenet as train_module
+import ship_audio_test_dataset as test_module
 from ship_audio_split_dataset import WAV_SUBTYPE
 
 
@@ -349,7 +350,7 @@ def main(args: argparse.Namespace) -> None:
         RuntimeError: If the exported model is incompatible or gradients fail.
         OSError: If output files cannot be written.
     """
-    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    device = test_module.get_device()
     model = load_model(model_path=args.model_path, device=device)
     audio, mel, log_mel = load_features(
         wav_path=args.wav_path,
