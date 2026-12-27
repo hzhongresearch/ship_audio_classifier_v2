@@ -16,7 +16,7 @@ import torch.nn.functional as F
 
 import ship_audio_train_mobilenet as train_module
 import ship_audio_test_dataset as test_module
-from ship_audio_split_dataset import WAV_SUBTYPE
+from ship_audio_convert_dataset import WAV_SUBTYPE
 
 
 def arguments() -> argparse.Namespace:
